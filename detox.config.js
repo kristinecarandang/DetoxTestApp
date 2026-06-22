@@ -29,8 +29,10 @@ module.exports = {
       device: 'simulator',
     },
   },
-  testRunner: 'jest',
-  testRunnerArguments: {
-    configPath: 'e2e/jest.config.js',
+  testRunner: {
+    args: {
+      '$0': 'jest', // <-- Make sure this key is here!
+      config: 'e2e/jest.config.js',
+    },
   },
 };

@@ -4,5 +4,5 @@ module.exports = {
     '**/__tests__/**/*.[jt]s?(x)',
     '**/?(*.)+(spec|test).[tj]s?(x)',
   ],
-  testPathIgnorePatterns: ['e2e'],
+  //testPathIgnorePatterns: ['e2e'],
 };
