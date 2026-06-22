@@ -1,0 +1,8 @@
+module.exports = {
+  testEnvironment: 'node',
+  testRunner: 'jest-circus/runner',
+  testTimeout: 120000,
+  testRegex: '.e2e.js$',
+  reporters: ['detox/runners/jest/streamlineReporter'],
+  verbose: true,
+};
