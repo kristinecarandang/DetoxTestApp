@@ -30,4 +30,7 @@ module.exports = {
     },
   },
   testRunner: 'jest',
+  testRunnerArguments: {
+    configPath: 'e2e/jest.config.js',
+  },
 };
